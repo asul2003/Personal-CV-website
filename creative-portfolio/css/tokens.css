@@ -1,0 +1,71 @@
+/* ==========================================================================
+   Design Tokens — Colors, Typography, Shadows, Layout & Motion
+   ========================================================================== */
+
+:root {
+  /* Surface & Brand Colors */
+  --bg-stone: #DFD9CE;
+  --bg-stone-dark: #D0C8BA;
+  --surface-input: #F9F7F2;
+
+  --cobalt: #1344C6;
+  --cobalt-deep: #0E359E;
+  --cobalt-shadow: #092472;
+  --cobalt-bright: #2157E3;
+  --cobalt-light: #E6EEFF;
+
+  --sticky-yellow: #F7E968;
+  --sticky-fold: #D8C843;
+  --sticky-hover: #FAF082;
+
+  --ink: #161616;
+  --ink-body: #2B2A27;
+  --ink-muted: #46433E;
+  --white: #FFFFFF;
+
+  --tape: rgba(255, 252, 232, 0.72);
+  --tape-border: rgba(22, 22, 22, 0.08);
+
+  /* Semantic Status Colors */
+  --status-online: #16A34A;
+  --status-online-ring: rgba(22, 163, 74, 0.2);
+  --success-bg: #E8F8EE;
+  --success-ink: #14532D;
+  --success-border: #16A34A;
+  --error-bg: #FEF2F2;
+  --error-ink: #7F1D1D;
+  --error-border: #DC2626;
+
+  /* Typography */
+  --font-display: 'Syne', system-ui, -apple-system, sans-serif;
+  --font-marker: 'Permanent Marker', cursive, sans-serif;
+  --font-hand: 'Caveat', cursive, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Elevation & Shadows */
+  --shadow-sticky:
+    0 12px 24px -6px rgba(22, 22, 22, 0.16),
+    0 4px 8px -2px rgba(22, 22, 22, 0.10);
+  --shadow-sticky-hover:
+    0 20px 32px -8px rgba(22, 22, 22, 0.22),
+    0 8px 14px -4px rgba(22, 22, 22, 0.12);
+  --shadow-card:
+    0 14px 30px -10px rgba(7, 22, 74, 0.45),
+    0 4px 10px -2px rgba(7, 22, 74, 0.28);
+  --shadow-card-hover:
+    0 22px 38px -10px rgba(7, 22, 74, 0.58),
+    0 8px 16px -4px rgba(7, 22, 74, 0.35);
+  --shadow-collage:
+    0 18px 36px -12px rgba(22, 22, 22, 0.24),
+    0 6px 12px -4px rgba(22, 22, 22, 0.12);
+
+  /* Layout */
+  --container-max: 1180px;
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}

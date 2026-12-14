@@ -1,0 +1,78 @@
+/* ==========================================================================
+   Responsive Breakpoints & Motion Preferences
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero-grid,
+  .desk-capabilities,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-collage {
+    order: -1;
+    padding-top: 0.5rem;
+  }
+
+  .works-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links,
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .sticky-notes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .works-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 1.5rem, var(--container-max));
+  }
+
+  .sticky-notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-floating-sticky {
+    position: static;
+    max-width: 100%;
+    margin-top: 1rem;
+    transform: rotate(-1.5deg);
+  }
+
+  .hero-collage {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
